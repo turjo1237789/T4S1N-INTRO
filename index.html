@@ -1,377 +1,228 @@
 <!DOCTYPE html>
 
-<html class="dark" lang="en"><head>
+<html class="light" lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@500;600&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<title>T4S1N | Reverse Engineer</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
       tailwind.config = {
         darkMode: "class",
         theme: {
           extend: {
             colors: {
-              "on-primary-container": "#005359",
-              "inverse-on-surface": "#565555",
-              "on-tertiary": "#605f5e",
-              "surface-container-low": "#080808",
-              "on-secondary": "#390050",
-              "on-primary": "#000000",
-              "surface-bright": "#1a1a1a",
-              "surface-container-high": "#121212",
-              "secondary-fixed": "#f0c1ff",
-              "inverse-surface": "#fcf9f8",
-              "surface-container-highest": "#181818",
-              "on-surface": "#ffffff",
-              "surface-variant": "#121212",
-              "tertiary-container": "#edeaea",
-              "tertiary": "#fcf9f8",
-              "on-background": "#ffffff",
-              "surface": "#050505",
-              "on-tertiary-container": "#575656",
-              "outline-variant": "#333333",
-              "error": "#ff716c",
-              "on-surface-variant": "#9ca3af",
-              "surface-dim": "#050505",
-              "outline": "#4b5563",
-              "background": "#050505",
-              "on-primary-fixed-variant": "#005e64",
-              "primary": "#00f2ff",
-              "inverse-primary": "#006a71",
-              "primary-fixed": "#00eefc",
-              "on-primary-fixed": "#003f43",
-              "surface-container": "#0a0a0a",
-              "secondary": "#bd3dff",
-              "on-secondary-fixed": "#58007a",
-              "tertiary-fixed-dim": "#f3f0ef",
-              "surface-tint": "#00f2ff",
-              "error-container": "#9f0519",
-              "secondary-fixed-dim": "#eaaeff",
-              "primary-container": "#00eefc",
-              "on-tertiary-fixed-variant": "#6e6d6d",
-              "primary-fixed-dim": "#00deec",
-              "error-dim": "#d7383b",
-              "on-secondary-fixed-variant": "#8300b4",
-              "secondary-container": "#9800d0",
-              "secondary-dim": "#b90afc",
-              "on-error": "#490006",
-              "surface-container-lowest": "#000000",
-              "on-tertiary-fixed": "#515050",
-              "tertiary-dim": "#edeaea",
-              "on-secondary-container": "#fff5fc",
-              "primary-dim": "#00deec",
-              "tertiary-fixed": "#ffffff",
-              "on-error-container": "#ffa8a3"
+              "surface-container-high": "#e5e9eb",
+              "on-secondary-fixed": "#3c4044",
+              "background": "#f8f9fa",
+              "tertiary": "#5a6066",
+              "on-background": "#2d3335",
+              "tertiary-dim": "#4e545a",
+              "on-tertiary-fixed-variant": "#565c63",
+              "primary-fixed": "#bcdeff",
+              "primary-dim": "#355672",
+              "surface-container": "#ebeef0",
+              "secondary-fixed-dim": "#d2d4da",
+              "primary-container": "#bcdeff",
+              "secondary": "#5c5f64",
+              "error-dim": "#67040d",
+              "surface-tint": "#41627e",
+              "error": "#a83836",
+              "surface-dim": "#d5dbdd",
+              "on-surface": "#2d3335",
+              "secondary-dim": "#505358",
+              "on-surface-variant": "#5a6062",
+              "on-tertiary": "#f6f9ff",
+              "secondary-fixed": "#e0e2e8",
+              "on-primary-container": "#2e506b",
+              "on-secondary": "#f7f9fe",
+              "surface-container-highest": "#dee3e6",
+              "surface": "#f8f9fa",
+              "outline": "#767c7e",
+              "tertiary-fixed-dim": "#d0d5dd",
+              "tertiary-container": "#dee3eb",
+              "on-primary-fixed-variant": "#385975",
+              "primary-fixed-dim": "#aed0f0",
+              "on-error-container": "#6e0a12",
+              "outline-variant": "#adb3b5",
+              "inverse-on-surface": "#9b9d9e",
+              "on-secondary-fixed-variant": "#585c60",
+              "on-secondary-container": "#4f5256",
+              "on-error": "#fff7f6",
+              "surface-container-lowest": "#ffffff",
+              "secondary-container": "#e0e2e8",
+              "tertiary-fixed": "#dee3eb",
+              "on-tertiary-container": "#4d5259",
+              "error-container": "#fa746f",
+              "on-primary-fixed": "#193d57",
+              "on-tertiary-fixed": "#3a4046",
+              "inverse-surface": "#0c0f10",
+              "primary": "#41627e",
+              "on-primary": "#f6f9ff",
+              "surface-variant": "#dee3e6",
+              "surface-container-low": "#f1f4f5",
+              "surface-bright": "#f8f9fa",
+              "inverse-primary": "#bcdeff"
             },
             fontFamily: {
-              "headline": ["Space Grotesk"],
-              "body": ["Inter"],
+              "headline": ["Noto Serif"],
+              "body": ["Manrope"],
               "label": ["Manrope"]
             },
-            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.25rem", "full": "9999px"},
           },
         },
       }
     </script>
 <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+        }
         body {
-            background-color: #050505;
-            color: #ffffff;
-            overflow-x: hidden;
-            scroll-behavior: smooth;
+            font-family: 'Manrope', sans-serif;
+            background-color: #f8f9fa;
         }
-        .liquid-glass {
-            background: rgba(18, 18, 18, 0.4);
-            backdrop-filter: blur(24px);
-            border: 1px solid rgba(255, 255, 255, 0.05);
-            box-shadow: inset 0 0 40px rgba(0, 242, 255, 0.02);
+        .glass-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(32px);
+            border: 1px solid rgba(173, 179, 181, 0.15);
         }
-        .intense-glass {
-            background: rgba(10, 10, 10, 0.6);
-            backdrop-filter: blur(40px);
-            border: 1px solid rgba(0, 242, 255, 0.1);
-            box-shadow: 0 0 60px rgba(0, 0, 0, 0.5), inset 0 0 20px rgba(0, 242, 255, 0.05);
+        .mesh-bg {
+            background-color: #f8f9fa;
+            background-image: 
+                radial-gradient(at 0% 0%, hsla(208,32%,85%,1) 0, transparent 50%), 
+                radial-gradient(at 50% 0%, hsla(200,20%,92%,1) 0, transparent 50%), 
+                radial-gradient(at 100% 0%, hsla(208,32%,85%,1) 0, transparent 50%);
         }
-        .particle-bg {
-            background-image: radial-gradient(circle at 2px 2px, rgba(0, 242, 255, 0.15) 1px, transparent 0);
-            background-size: 60px 60px;
-            mask-image: linear-gradient(to bottom, black, transparent);
-        }
-        .text-glow {
-            text-shadow: 0 0 30px rgba(0, 242, 255, 0.4);
-        }
-        .ambient-light {
-            filter: blur(140px);
-            pointer-events: none;
-            opacity: 0.4;
-        }
-        .card-glow:hover {
-            box-shadow: 0 0 40px rgba(0, 242, 255, 0.1);
-            transform: translateY(-4px);
-            border-color: rgba(0, 242, 255, 0.3);
-        }
-        .skill-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-            gap: 1.5rem;
-        }
-        @keyframes reveal {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        .reveal {
-            animation: reveal 1s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
-        }
-        .delay-1 { animation-delay: 0.2s; }
-        .delay-2 { animation-delay: 0.4s; }
     </style>
 </head>
-<body class="font-body selection:bg-primary selection:text-on-primary">
-<!-- Background Elements -->
-<div class="fixed inset-0 z-0 overflow-hidden pointer-events-none">
-<div class="absolute inset-0 particle-bg opacity-40"></div>
-<div class="absolute top-[-10%] right-[-10%] w-[800px] h-[800px] bg-primary/10 rounded-full ambient-light"></div>
-<div class="absolute bottom-[-10%] left-[-10%] w-[900px] h-[900px] bg-secondary/10 rounded-full ambient-light"></div>
+<body class="mesh-bg min-h-screen text-on-surface">
+<nav class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-8 py-3 bg-white/70 dark:bg-slate-900/70 backdrop-blur-[32px] rounded-full mt-6 mx-auto w-[90%] max-w-5xl border border-white/10 shadow-[0_12px_40px_rgba(45,51,53,0.06)]">
+<div class="font-noto-serif font-bold text-2xl tracking-tighter text-[#2d3335] dark:text-white">T4S1N</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-[#41627e] font-bold border-b-2 border-[#41627e] pb-1 font-noto-serif text-lg tracking-tight" href="#identity">Identity</a>
+<a class="text-[#5a6062] hover:text-[#2d3335] transition-colors font-noto-serif text-lg tracking-tight" href="#research">Research</a>
+<a class="text-[#5a6062] hover:text-[#2d3335] transition-colors font-noto-serif text-lg tracking-tight" href="#projects">Projects</a>
+<a class="text-[#5a6062] hover:text-[#2d3335] transition-colors font-noto-serif text-lg tracking-tight" href="#archive">Archive</a>
 </div>
-<main class="relative z-10 min-h-screen flex flex-col items-center">
-<!-- Hero Section -->
-<section class="w-full min-h-screen flex flex-col items-center justify-center px-6 relative">
-<div class="w-full max-w-6xl">
-<div class="intense-glass rounded-2xl p-12 md:p-24 flex flex-col items-center text-center relative overflow-hidden reveal">
-<!-- Inner Glow Decor -->
-<div class="absolute -top-32 -left-32 w-64 h-64 bg-primary/15 blur-[100px] rounded-full"></div>
-<div class="absolute -bottom-32 -right-32 w-64 h-64 bg-secondary/15 blur-[100px] rounded-full"></div>
-<div class="relative z-10 space-y-10">
-<div class="inline-flex items-center gap-3 px-4 py-2 bg-white/5 border border-white/10 rounded-full backdrop-blur-md">
-<span class="w-2 h-2 rounded-full bg-primary animate-pulse shadow-[0_0_8px_rgba(0,242,255,1)]"></span>
-<span class="font-label text-[10px] uppercase tracking-[0.4em] text-white/70">Secure Node Online • Available</span>
+<button class="bg-[#41627e] text-[#f6f9ff] px-6 py-2 rounded-full font-manrope font-semibold hover:bg-primary-dim transition-all active:scale-95">Connect</button>
+</nav>
+<main class="pt-32 pb-20 px-4 md:px-0">
+<section class="max-w-6xl mx-auto flex flex-col items-center text-center mb-24" id="identity">
+<div class="mb-8 p-1 glass-card rounded-full inline-block">
+<img alt="T4S1N Avatar" class="w-24 h-24 rounded-full object-cover" data-alt="abstract digital portrait of a technical specialist with circuit patterns and soft cyan lighting on a clean white background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAoOyoDrWrmi70djdDY-4dL8cwtokIKs5JJcXoVT7aFWwVMMZOLhWohg1RrnMwiZFtFbGqkrKEoHTroWIpYL-i9-Bfd6D65NhKinAFzTITjdBia1DjVUI6S8pkZNMcZ1Ta1BmjNvxm6i0n8qLdOmBlsh_nCkiqAVp4-WhFcvwwtzE5_lsuO7gCOLMtHY2bdyzzJHRn8GmSApNeEcQvWBFiK4sd2uqe0208iEdiyrwFvPaCkFYuwet2Ye5wBLWQOyhf4ITCFHRaZH4"/>
 </div>
-<h1 class="font-headline text-7xl md:text-9xl font-bold tracking-tighter text-glow leading-tight">
-                        T4S1N
-                    </h1>
-<h2 class="font-headline text-3xl md:text-5xl text-white font-light max-w-4xl mx-auto leading-tight">
-                        Software <span class="text-primary font-medium">Reverse Engineer</span> <br class="hidden md:block"/> 
-                        &amp; <span class="text-secondary font-medium italic">Digital Creator</span>
-</h2>
-<p class="text-on-surface-variant font-body text-lg max-w-2xl mx-auto opacity-70">
-                        Carving the edge of the digital ether through low-level binary analysis and high-fidelity experience engineering.
-                    </p>
-<div class="flex flex-wrap justify-center gap-6 pt-8">
-<a class="px-10 py-5 bg-primary text-on-primary font-bold rounded-xl hover:shadow-[0_0_30px_rgba(0,242,255,0.4)] transition-all duration-500 hover:scale-[1.02]" href="#work">
-                            Project Archive
-                        </a>
-<a class="px-10 py-5 bg-white/5 border border-white/10 text-white font-bold rounded-xl hover:bg-white/10 transition-all duration-500 hover:scale-[1.02] backdrop-blur-xl" href="#expertise">
-                            The Methodology
-                        </a>
-</div>
-</div>
-<!-- Metrics Bento -->
-<div class="grid grid-cols-2 md:grid-cols-4 gap-12 mt-24 pt-16 border-t border-white/5 w-full">
-<div class="flex flex-col items-center md:items-start gap-1">
-<span class="font-label text-[10px] uppercase tracking-[0.2em] text-on-surface-variant">Origin</span>
-<span class="font-headline text-xl text-white">Digital Ether</span>
-</div>
-<div class="flex flex-col items-center md:items-start gap-1">
-<span class="font-label text-[10px] uppercase tracking-[0.2em] text-on-surface-variant">Focus Area</span>
-<span class="font-headline text-xl text-white">Memory Forensics</span>
-</div>
-<div class="flex flex-col items-center md:items-start gap-1">
-<span class="font-label text-[10px] uppercase tracking-[0.2em] text-on-surface-variant">Time in Field</span>
-<span class="font-headline text-xl text-white">06+ Years</span>
-</div>
-<div class="flex flex-col items-center md:items-start gap-1">
-<span class="font-label text-[10px] uppercase tracking-[0.2em] text-on-surface-variant">Encryption</span>
-<span class="font-headline text-xl text-primary">AES-256</span>
-</div>
-</div>
-</div>
-</div>
-<!-- Scroll Indicator -->
-<div class="absolute bottom-12 left-1/2 -translate-x-1/2 flex flex-col items-center gap-4 opacity-30">
-<span class="font-label text-[10px] tracking-[0.4em] uppercase">Scroll</span>
-<div class="w-[1px] h-12 bg-gradient-to-b from-primary to-transparent"></div>
-</div>
+<h1 class="font-headline text-5xl md:text-7xl font-bold tracking-tighter mb-4 text-on-surface">T4S1N</h1>
+<p class="font-headline italic text-2xl md:text-3xl text-primary mb-8 tracking-tight">Reverse Engineer &amp; Systems Architect</p>
+<div class="max-w-2xl text-on-surface-variant text-lg leading-relaxed font-body">
+                Deconstructing complexity to reveal the architectural soul of software. Specializing in binary analysis, security research, and performance optimization.
+            </div>
 </section>
-<!-- Technical Arsenal Section -->
-<section class="w-full max-w-7xl px-8 py-32" id="expertise">
-<div class="flex flex-col gap-20">
-<div class="flex flex-col md:flex-row md:items-end justify-between gap-8 reveal delay-1">
-<div class="space-y-4">
-<span class="font-label text-xs tracking-[0.5em] uppercase text-primary font-bold">Systems Expertise</span>
-<h2 class="font-headline text-5xl md:text-7xl font-bold tracking-tight">Technical Arsenal</h2>
+<section class="max-w-5xl mx-auto mb-32" id="research">
+<div class="flex flex-col md:flex-row gap-12 items-start">
+<div class="md:w-1/3">
+<h2 class="font-headline text-4xl font-bold mb-4">Expertise</h2>
+<p class="text-on-surface-variant font-body">Deep technical mastery in low-level systems and high-level automation.</p>
 </div>
-<p class="text-on-surface-variant max-w-md font-body text-lg leading-relaxed opacity-80">
-                    A comprehensive suite of capabilities ranging from low-level systems architecture to sophisticated frontend aesthetics.
-                </p>
+<div class="md:w-2/3 grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div class="glass-card p-8 rounded-lg group hover:bg-white transition-all duration-500">
+<div class="w-12 h-12 bg-primary-container rounded-lg flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary">terminal</span>
 </div>
-<div class="skill-grid reveal delay-2">
-<!-- Reverse Engineering -->
-<div class="liquid-glass p-8 rounded-2xl border border-white/5 hover:border-primary/30 transition-all duration-500 card-glow group">
-<div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-8 group-hover:bg-primary/20 transition-colors">
-<span class="material-symbols-outlined text-primary text-3xl group-hover:scale-110 transition-transform duration-300" data-icon="memory">memory</span>
+<h3 class="font-headline text-xl font-bold mb-2">C++</h3>
+<p class="text-on-surface-variant font-body text-sm leading-relaxed">High-performance systems programming, memory management, and binary manipulation.</p>
 </div>
-<h3 class="font-headline font-bold text-xl mb-3 text-white">Reverse Engineering</h3>
-<p class="text-on-surface-variant text-sm leading-relaxed opacity-70">Deep architectural analysis of binary structures, flow obfuscation, and proprietary logic protocols.</p>
+<div class="glass-card p-8 rounded-lg group hover:bg-white transition-all duration-500">
+<div class="w-12 h-12 bg-primary-container rounded-lg flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary">code</span>
 </div>
-<!-- C++ & Python -->
-<div class="liquid-glass p-8 rounded-2xl border border-white/5 hover:border-primary/30 transition-all duration-500 card-glow group">
-<div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-8 group-hover:bg-primary/20 transition-colors">
-<span class="material-symbols-outlined text-primary text-3xl group-hover:scale-110 transition-transform duration-300" data-icon="terminal">terminal</span>
-</div>
-<h3 class="font-headline font-bold text-xl mb-3 text-white">C++ &amp; Python</h3>
-<p class="text-on-surface-variant text-sm leading-relaxed opacity-70">High-performance systems programming and rapid scripting for complex automation and data analysis.</p>
-</div>
-<!-- PC Game Tools -->
-<div class="liquid-glass p-8 rounded-2xl border border-white/5 hover:border-primary/30 transition-all duration-500 card-glow group">
-<div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-8 group-hover:bg-primary/20 transition-colors">
-<span class="material-symbols-outlined text-primary text-3xl group-hover:scale-110 transition-transform duration-300" data-icon="architecture">architecture</span>
-</div>
-<h3 class="font-headline font-bold text-xl mb-3 text-white">PC Game Tools</h3>
-<p class="text-on-surface-variant text-sm leading-relaxed opacity-70">Developing bespoke utilities for asset extraction, memory manipulation, and engine hooks.</p>
-</div>
-<!-- PC Optimizer -->
-<div class="liquid-glass p-8 rounded-2xl border border-white/5 hover:border-primary/30 transition-all duration-500 card-glow group">
-<div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-8 group-hover:bg-primary/20 transition-colors">
-<span class="material-symbols-outlined text-primary text-3xl group-hover:scale-110 transition-transform duration-300" data-icon="speed">speed</span>
-</div>
-<h3 class="font-headline font-bold text-xl mb-3 text-white">PC Optimizer</h3>
-<p class="text-on-surface-variant text-sm leading-relaxed opacity-70">Kernel-level tuning and system process management to extract maximum hardware efficiency.</p>
-</div>
-<!-- Emulator Modification -->
-<div class="liquid-glass p-8 rounded-2xl border border-white/5 hover:border-primary/30 transition-all duration-500 card-glow group">
-<div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-8 group-hover:bg-primary/20 transition-colors">
-<span class="material-symbols-outlined text-primary text-3xl group-hover:scale-110 transition-transform duration-300" data-icon="stadia_controller">stadia_controller</span>
-</div>
-<h3 class="font-headline font-bold text-xl mb-3 text-white">Emulator Modding</h3>
-<p class="text-on-surface-variant text-sm leading-relaxed opacity-70">Customizing virtualization environments for research, performance enhancement, and feature parity.</p>
-</div>
-<!-- Game Cheat Making -->
-<div class="liquid-glass p-8 rounded-2xl border border-white/5 hover:border-primary/30 transition-all duration-500 card-glow group">
-<div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-8 group-hover:bg-primary/20 transition-colors">
-<span class="material-symbols-outlined text-primary text-3xl group-hover:scale-110 transition-transform duration-300" data-icon="security">security</span>
-</div>
-<h3 class="font-headline font-bold text-xl mb-3 text-white">Game Cheat Dev</h3>
-<p class="text-on-surface-variant text-sm leading-relaxed opacity-70">Advanced memory injection, internal/external hooks, and bypasses for anti-cheat subsystems.</p>
-</div>
-<!-- Web Designing -->
-<div class="liquid-glass p-8 rounded-2xl border border-white/5 hover:border-primary/30 transition-all duration-500 card-glow group">
-<div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-8 group-hover:bg-primary/20 transition-colors">
-<span class="material-symbols-outlined text-primary text-3xl group-hover:scale-110 transition-transform duration-300" data-icon="dashboard_customize">dashboard_customize</span>
-</div>
-<h3 class="font-headline font-bold text-xl mb-3 text-white">Web Designing</h3>
-<p class="text-on-surface-variant text-sm leading-relaxed opacity-70">Crafting high-end, premium digital artifacts with sophisticated motion and editorial layouts.</p>
+<h3 class="font-headline text-xl font-bold mb-2">Python</h3>
+<p class="text-on-surface-variant font-body text-sm leading-relaxed">Rapid prototyping of automation scripts, research tools, and data analysis pipelines.</p>
 </div>
 </div>
 </div>
 </section>
-<!-- Signature Showcase Section -->
-<section class="w-full max-w-7xl px-8 py-32 grid grid-cols-1 md:grid-cols-12 gap-8" id="work">
-<!-- Project Large -->
-<div class="md:col-span-8 group relative overflow-hidden rounded-3xl bg-surface-container h-[600px] border border-white/5 reveal">
-<img class="absolute inset-0 w-full h-full object-cover opacity-40 group-hover:scale-110 group-hover:opacity-60 transition-all duration-1000 ease-out" data-alt="Futuristic digital landscape with neon lines, geometric floating shapes, deep purple and cyan lighting, cinematic atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGwYDIe8ZSXFEVqZHy_Hpmwjb0dcRi33HWJ-cz-v2D-A8GEHqi2Z5oOR8QFRLnBnTl8Utl2ZXgmRkC4BZA5JcbqhtNIOIzpcxAj9BKy3nhtM_8bWWcCU4ngYrEc-ziaQQv-LOeVuDwb8jF0NrALIv3cnT4zWBYYpc_HIzVoR0aUW4hVNB7EUCw_7SPzOvSKqnpK_htr8xLMARhAO5J_lNBehbKhjH5WW3P6-Nc2VUr8j3zTiXeVUW1NO8i3_2CP73aBaraUFilXL8j"/>
-<div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/40 to-transparent"></div>
-<div class="absolute inset-0 bg-gradient-to-r from-surface/80 via-transparent to-transparent"></div>
-<div class="absolute bottom-0 left-0 p-12 max-w-xl">
-<span class="px-4 py-1.5 bg-primary/10 border border-primary/20 text-primary text-[10px] font-bold tracking-[0.3em] uppercase rounded-full backdrop-blur-md mb-6 inline-block">Security Research Case</span>
-<h3 class="font-headline text-5xl font-bold text-white mb-4 leading-tight">Project Obsidian</h3>
-<p class="text-on-surface-variant text-lg leading-relaxed opacity-80 mb-8">Exploring the intersection of dark-themed brutalist architecture and liquid motion systems for mission-critical interfaces.</p>
-<button class="flex items-center gap-3 text-white font-bold group-hover:text-primary transition-colors">
-                    View Dossier <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
-</button>
+<section class="max-w-6xl mx-auto mb-32 px-4" id="projects">
+<h2 class="font-headline text-4xl font-bold mb-12 text-center">Selected Projects</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="glass-card rounded-lg overflow-hidden flex flex-col hover:shadow-[0_20px_60px_rgba(45,51,53,0.1)] transition-all duration-500 border border-white/20">
+<div class="h-48 overflow-hidden">
+<img alt="PC Tools" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="minimalist aesthetic of computer server hardware with soft blue glowing lights in a dark clean environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOVNjsCr-BMG6PQy_FGXCm9HnzrtJxaQGzscwAkpW0djmf0l5__SkBOcAM7m_-ifue1HOPUY5y0JOxvDS_CVuOJ_tLs3QQL4npeRmbo6JORxhvvVFAUKaWj3N84_BF2KL489muJRMiSorYylfr8ji7hMsz-DamBWmq5eeZ6co8oH5MkrlB4BjK0x1wXkMMZDcLXilwdANBhFHojqiT-skPLHkrkHL5Y4O8JuuTagfK-KGRZiz3yvgncrzyPeiW3-1WeXIeHkEGfko"/>
+</div>
+<div class="p-8">
+<span class="text-[10px] font-bold tracking-[0.2em] text-primary uppercase mb-3 block">Utility</span>
+<h3 class="font-headline text-2xl font-bold mb-4">PC Tools</h3>
+<p class="text-on-surface-variant text-sm mb-6 leading-relaxed">A comprehensive suite of low-level diagnostic utilities designed for deep system inspection.</p>
+<a class="text-primary font-bold text-sm flex items-center gap-2 group" href="#">
+                            VIEW PROJECT <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
 </div>
 </div>
-<!-- Featured Info Card -->
-<div class="md:col-span-4 bg-surface-container-high rounded-3xl p-10 flex flex-col justify-between border border-white/10 relative overflow-hidden reveal delay-1">
-<div class="relative z-10">
-<div class="w-16 h-16 rounded-2xl bg-secondary/10 flex items-center justify-center mb-8">
-<span class="material-symbols-outlined text-secondary text-4xl" data-icon="auto_awesome">auto_awesome</span>
+<div class="glass-card rounded-lg overflow-hidden flex flex-col hover:shadow-[0_20px_60px_rgba(45,51,53,0.1)] transition-all duration-500 border border-white/20">
+<div class="h-48 overflow-hidden">
+<img alt="PC Optimizer" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="abstract visualization of high-speed data flow and performance optimization lines on a clean light background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCNR_bSRrDOsOq1DpAf8Xuz6k4N7LiSjgX3EfaF6KZVUcFSFqVdLIPjvTGOdZlVEvmPjY5AMJuC5xHktJKtzJnBf-49kDyg8oGKKr2yyvhw2AADe1yA7O4STf0PS7TFp6ge-tcFABBqCi1lgGHPzCbiEeLVh4hQhOzcKHOidMUzsltZ6OnSi-M6RnEJUsvCSMwIdcqkonxGcGHtWzn2ntz24s-LRP8pbkG461Q5abWeI_qkD5yX_asZRG68NQgCukBk8HAZJabpqI"/>
 </div>
-<h3 class="font-headline text-3xl font-bold mb-6 leading-tight text-white">Aesthetic Mastery</h3>
-<p class="text-on-surface-variant text-lg leading-relaxed opacity-70">
-                    Blending hyper-precise technical logic with luxury editorial design to create digital artifacts that are both functional and visually arresting.
-                </p>
-</div>
-<div class="relative z-10 pt-10 border-t border-white/10">
-<div class="flex items-center gap-5">
-<div class="w-14 h-14 rounded-full bg-white/5 flex items-center justify-center border border-white/10">
-<span class="material-symbols-outlined text-primary text-2xl" data-icon="token">token</span>
-</div>
-<div>
-<div class="text-[10px] uppercase tracking-[0.2em] text-on-surface-variant mb-1">Stack Protocol</div>
-<div class="text-base font-bold text-white">C++ • Python • React</div>
+<div class="p-8">
+<span class="text-[10px] font-bold tracking-[0.2em] text-primary uppercase mb-3 block">Performance</span>
+<h3 class="font-headline text-2xl font-bold mb-4">PC Optimizer</h3>
+<p class="text-on-surface-variant text-sm mb-6 leading-relaxed">Kernel-level optimization tool that reclaims system resources through intelligent thread management.</p>
+<a class="text-primary font-bold text-sm flex items-center gap-2 group" href="#">
+                            VIEW PROJECT <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
 </div>
 </div>
+<div class="glass-card rounded-lg overflow-hidden flex flex-col hover:shadow-[0_20px_60px_rgba(45,51,53,0.1)] transition-all duration-500 border border-white/20">
+<div class="h-48 overflow-hidden">
+<img alt="Game Cheats" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="close up of mechanical keyboard with subtle RGB lighting in a clean gaming setup aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnLku5-Ud7orlCuQukG285dYALd--l3rfZeMZml1CyjyFKPtb2e3lQogLpVL4GvrCzrNzKGFHL9KqPE4SJIDwTPw9Z4zFhSF7rWOhVf2wwZJd9yM6MGXOsoV539ZcLpOF5T1OBw66fnD5rzNLGmN1H-DHN4CnBL_hmolRw3OBlR-nKF7cqFJMdQR5aBU6FyK7rqLsvXyQlBZQNB_kI5buqirPSzLf1sELMSHgYJoSCzbZPb_tAZEkZPIDDN00hFpbLK3ekF4YJLRs"/>
 </div>
-<!-- Glow Decor -->
-<div class="absolute -top-10 -right-10 w-40 h-40 bg-secondary/5 blur-3xl rounded-full"></div>
-<div class="absolute -bottom-10 -left-10 w-40 h-40 bg-primary/5 blur-3xl rounded-full"></div>
+<div class="p-8">
+<span class="text-[10px] font-bold tracking-[0.2em] text-primary uppercase mb-3 block">Research</span>
+<h3 class="font-headline text-2xl font-bold mb-4">Game Cheats</h3>
+<p class="text-on-surface-variant text-sm mb-6 leading-relaxed">Educational research projects focusing on memory hooking and assembly-level game logic analysis.</p>
+<a class="text-primary font-bold text-sm flex items-center gap-2 group" href="#">
+                            VIEW PROJECT <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
 </div>
 </section>
-<!-- Detailed Footer Section -->
-<footer class="w-full py-24 px-8 border-t border-white/5 font-body relative overflow-hidden">
-<div class="absolute top-0 left-1/2 -translate-x-1/2 w-1/2 h-[1px] bg-gradient-to-r from-transparent via-primary/30 to-transparent"></div>
-<div class="max-w-7xl mx-auto flex flex-col items-center gap-16">
-<div class="flex flex-col items-center gap-4">
-<div class="text-primary font-bold text-4xl tracking-tighter font-headline text-glow">T4S1N</div>
-<div class="h-1 w-8 bg-secondary rounded-full"></div>
-</div>
-<div class="grid grid-cols-2 md:grid-cols-6 gap-8 md:gap-16">
-<a class="group flex flex-col items-center gap-3" href="#">
-<span class="material-symbols-outlined text-3xl text-neutral-600 group-hover:text-primary transition-all duration-500 hover:drop-shadow-[0_0_8px_rgba(0,242,255,0.6)]" data-icon="facebook">social_leaderboard</span>
-<span class="text-[10px] tracking-[0.3em] text-neutral-700 uppercase group-hover:text-primary transition-colors">Facebook</span>
-</a>
-<a class="group flex flex-col items-center gap-3" href="#">
-<span class="material-symbols-outlined text-3xl text-neutral-600 group-hover:text-primary transition-all duration-500 hover:drop-shadow-[0_0_8px_rgba(0,242,255,0.6)]" data-icon="youtube">video_youtube</span>
-<span class="text-[10px] tracking-[0.3em] text-neutral-700 uppercase group-hover:text-primary transition-colors">YouTube</span>
-</a>
-<a class="group flex flex-col items-center gap-3" href="#">
-<span class="material-symbols-outlined text-3xl text-neutral-600 group-hover:text-primary transition-all duration-500 hover:drop-shadow-[0_0_8px_rgba(0,242,255,0.6)]" data-icon="tiktok">youtube_trending</span>
-<span class="text-[10px] tracking-[0.3em] text-neutral-700 uppercase group-hover:text-primary transition-colors">TikTok</span>
-</a>
-<a class="group flex flex-col items-center gap-3" href="#">
-<span class="material-symbols-outlined text-3xl text-neutral-600 group-hover:text-primary transition-all duration-500 hover:drop-shadow-[0_0_8px_rgba(0,242,255,0.6)]" data-icon="discord">chat</span>
-<span class="text-[10px] tracking-[0.3em] text-neutral-700 uppercase group-hover:text-primary transition-colors">Discord</span>
-</a>
-<a class="group flex flex-col items-center gap-3" href="#">
-<span class="material-symbols-outlined text-3xl text-neutral-600 group-hover:text-primary transition-all duration-500 hover:drop-shadow-[0_0_8px_rgba(0,242,255,0.6)]" data-icon="instagram">retweet</span>
-<span class="text-[10px] tracking-[0.3em] text-neutral-700 uppercase group-hover:text-primary transition-colors">Instagram</span>
-</a>
-<a class="group flex flex-col items-center gap-3" href="#">
-<span class="material-symbols-outlined text-3xl text-neutral-600 group-hover:text-primary transition-all duration-500 hover:drop-shadow-[0_0_8px_rgba(0,242,255,0.6)]" data-icon="github">hub</span>
-<span class="text-[10px] tracking-[0.3em] text-neutral-700 uppercase group-hover:text-primary transition-colors">GitHub</span>
-</a>
-</div>
-<div class="w-full flex flex-col md:flex-row justify-between items-center gap-8 pt-12 border-t border-white/5">
-<p class="text-neutral-500 font-label tracking-[0.3em] text-[11px] font-bold hover:text-white transition-colors cursor-default">
-                    &lt;/&gt; DEVELOPED WITH LOVE &amp; CARE BY T4S1N
-                </p>
-<div class="flex gap-8">
-<span class="text-[10px] tracking-widest text-neutral-600 uppercase">System Status: Optimal</span>
-<span class="text-[10px] tracking-widest text-neutral-600 uppercase">© 2024 Terminal Protocol</span>
+<section class="max-w-4xl mx-auto px-4" id="archive">
+<div class="bg-surface-container-low rounded-xl p-12 text-center border border-outline-variant/10">
+<h2 class="font-headline text-3xl font-bold mb-6">Archive Access</h2>
+<p class="text-on-surface-variant mb-10 max-w-xl mx-auto">Access my public repositories, technical write-ups, and legacy codebase documentation.</p>
+<div class="flex flex-wrap justify-center gap-4">
+<button class="bg-white px-8 py-3 rounded-lg font-bold text-primary border border-primary/10 hover:bg-primary hover:text-white transition-all">GitHub Profile</button>
+<button class="bg-white px-8 py-3 rounded-lg font-bold text-primary border border-primary/10 hover:bg-primary hover:text-white transition-all">Documentation</button>
 </div>
 </div>
-</div>
-</footer>
+</section>
 </main>
-<script>
-    // Intersection Observer for reveal animations
-    const observerOptions = {
-        threshold: 0.1,
-        rootMargin: '0px 0px -50px 0px'
-    };
-
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('reveal');
-                observer.unobserve(entry.target);
-            }
-        });
-    }, observerOptions);
-
-    document.querySelectorAll('.reveal, .liquid-glass').forEach(el => {
-        observer.observe(el);
-    });
-</script>
+<footer class="flex flex-col items-center gap-6 px-4 py-12 w-full bg-[#f8f9fa] dark:bg-slate-950 border-t border-[#adb3b5]/10">
+<div class="font-noto-serif font-semibold text-[#2d3335] dark:text-white text-xl">T4S1N</div>
+<div class="flex gap-8 text-[#5a6062] font-manrope text-sm tracking-widest uppercase">
+<a class="hover:text-[#41627e] transition-colors duration-200" href="#">Privacy</a>
+<a class="hover:text-[#41627e] transition-colors duration-200" href="#">Security</a>
+</div>
+<div class="text-[#5a6062] font-manrope text-xs tracking-[0.3em] uppercase opacity-80 mt-4">
+            DEVELOPED WITH LOVE &amp; CARE BY T4S1N
+        </div>
+</footer>
+<div class="md:hidden fixed bottom-0 left-0 right-0 bg-white/80 backdrop-blur-xl px-6 py-4 flex justify-around items-center border-t border-outline-variant/10 z-50">
+<a class="flex flex-col items-center text-primary" href="#identity">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">fingerprint</span>
+<span class="text-[10px] font-bold mt-1 uppercase">Identity</span>
+</a>
+<a class="flex flex-col items-center text-on-surface-variant" href="#research">
+<span class="material-symbols-outlined">analytics</span>
+<span class="text-[10px] font-bold mt-1 uppercase">Expertise</span>
+</a>
+<a class="flex flex-col items-center text-on-surface-variant" href="#projects">
+<span class="material-symbols-outlined">layers</span>
+<span class="text-[10px] font-bold mt-1 uppercase">Projects</span>
+</a>
+</div>
 </body></html>
